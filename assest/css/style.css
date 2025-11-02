@@ -1,0 +1,75 @@
+ body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff5f8;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    .cv-container {
+      width: 70%;
+      background: white;
+      margin: 40px auto;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      border-radius: 15px;
+      overflow: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #ff7bb1, #ff9ecf);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    header p {
+      margin: 8px 0;
+      font-size: 1.1em;
+    }
+    section {
+      padding: 25px 40px;
+    }
+ h2 {
+      color: #ff7bb1;
+      border-bottom: 2px solid #ff9ecf;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+    ul {
+      list-style: none;
+      padding-left: 10px;
+    }
+    ul li {
+      padding: 5px 0;
+      line-height: 1.6;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0;
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: left;
+    }
+    table th {
+      background-color: #ffe3ef;
+    }
+    .qualities span {
+      background: #ffe3ef;
+      color: #ff4c8b;
+      padding: 5px 12px;
+      border-radius: 15px;
+      display: inline-block;
+      margin: 4px;
+      font-size: 0.95em;
+    }
+  footer {
+      text-align: center;
+      background: #ff9ecf;
+      color: white;
+      padding: 15px;
+      font-size: 0.9em;
+    }
